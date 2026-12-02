@@ -90,7 +90,7 @@ history = get_history('shreyas')
 for message in history.messages:
     role = 'user' if message.type == 'human' else 'assistant'
     with st.chat_message(role):
-        st.write(message.content)
+        st.write(message.text)
     
 # Ask for Query...
 query = st.chat_input("Ask anything about your document")
@@ -108,4 +108,4 @@ if query:
                     }
                 }
             )
-            st.write(response.content)
+            st.write(response.text)
