@@ -16,6 +16,11 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Streamlit Headers Section
+st.set_page_config(
+    page_title="HeteroRAG",
+    page_icon="📄",
+    layout="wide"
+)
 st.title('Hetero RAG')
 st.sidebar.title('Upload The Document')
 
@@ -38,8 +43,6 @@ if not uploaded_files:
     st.stop()
 
 
-        
-        
 
 # Chatbot Session State
 if ("chatbot" not in st.session_state or st.session_state.get('file_signature') != file_signature):
